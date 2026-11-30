@@ -13,7 +13,7 @@ Mel also contributed [**46 additional images for the No cat category**](dataset/
 
 This project explores how image classification could help a multi-cat household serve each cat the right food. Esther eats weight-management food, Chewy eats hairball-control food, and Picnic eats kitten food. In our proposed system, a camera on an automatic feeder would identify the cat at the bowl and dispense that cat's assigned food, helping prevent the cats from eating one another's meals.
 
-Mel and Mia each contributed 100 photographs, as shown above. The folders identify the contributors; the model's classes identify Esther, Chewy, Picnic, and No cat. Another household could adapt the idea by collecting photos of its own pets, retraining and testing the model, and setting a food assignment for each pet.
+Mel and Mia each contributed 100 photographs. The folders identify the contributors; the model's classes identify Esther, Chewy, Picnic, and No cat. Another household could adapt the idea by collecting photos of its own pets, retraining and testing the model, and setting a food assignment for each pet.
 
 ## 2. Model and demo
 
@@ -23,6 +23,6 @@ The webpage does not connect to or control an automatic feeder. A real feeder wo
 
 ## 3. Data collection and ethics
 
-The original 200 cat photos are organized by contributor, while the model training samples are organized by cat. Those are different groupings and should not be treated as the same counts. The photos may include similar backgrounds, repeated poses, uneven lighting, and other patterns that make a model appear more accurate than it would be on new images.
+The cat photos are organized by contributor, while the model training samples are organized by cat. The photos may include similar backgrounds, repeated poses, uneven lighting, and other patterns that make a model appear more accurate than it would be on new images.
 
 Before using this idea to dispense food, we would need to test it on photos withheld from training and under varied lighting, camera angles, and feeding conditions. A wrong prediction could give a cat food intended for another cat, so the current classifier should not make feeding decisions by itself. The people who collected and labeled the images chose what the model could see; those choices shape its limits. Any new household would need its own representative photos and careful testing. Pet photos should be shared with the owners' permission, especially when they reveal details of a private home.
