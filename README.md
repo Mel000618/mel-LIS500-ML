@@ -7,7 +7,7 @@ This repository contains the image dataset and a browser demo for a Teachable Ma
 | Mel | [`dataset/Mel/class1/`](dataset/Mel/class1/) | 100 |
 | Mia | [`dataset/Mia/class1/`](dataset/Mia/class1/) | 100 |
 
-Mel also contributed [**46 additional images for the No cat category**](dataset/no-cat/Mel/) for the second iteration.
+Mel also contributed [**45 additional images for the No cat category**](dataset/no-cat/Mel/) for the second iteration. One photo showing cats was moved to [label review](dataset/review/Mel/) and is excluded from the No cat set.
 
 ## 1. Project background and contributions
 
